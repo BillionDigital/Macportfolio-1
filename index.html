@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>McDavies Akwuebue · Automation &amp; Community Systems</title>
+<meta name="description" content="Freelance AI automation specialist and community manager. n8n, Make.com, Zapier workflows plus Discord &amp; Skool community management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav-logo">MA<span class="cursor">_</span></a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#toolkit">Toolkit</a>
+    <a href="#community">Community</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span>automation &amp; community, built to run themselves</p>
+        <h1 class="hero-title">Systems that work<br>while you don't.</h1>
+        <p class="hero-sub">I'm McDavies, a freelance automation builder and community manager based in Bratislava. I connect the tools your business runs on, and run the communities your customers show up for.</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">See the work</a>
+          <a href="mailto:mcdaviesakwuebue@gmail.com" class="btn btn-ghost">Email me</a>
+        </div>
+      </div>
+
+      <div class="hero-diagram-wrap">
+      <div class="hero-diagram" id="heroDiagram" aria-hidden="true">
+        <div class="diagram-glow"></div>
+        <svg viewBox="0 0 460 360" class="flow-svg">
+          <path id="pathA" class="wire" d="M50,60 C140,60 140,150 230,150" />
+          <path id="pathB" class="wire" d="M230,150 C300,150 300,80 390,80" />
+          <path id="pathC" class="wire" d="M230,150 C300,150 300,230 390,230" />
+
+          <circle class="pulse" r="4.5">
+            <animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto">
+              <mpath href="#pathA"/>
+            </animateMotion>
+          </circle>
+          <circle class="pulse pulse-b" r="4.5">
+            <animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite" rotate="auto">
+              <mpath href="#pathB"/>
+            </animateMotion>
+          </circle>
+          <circle class="pulse pulse-c" r="4.5">
+            <animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite" rotate="auto">
+              <mpath href="#pathC"/>
+            </animateMotion>
+          </circle>
+
+          <g class="node" transform="translate(16,40)">
+            <rect width="130" height="40" rx="8"/>
+            <text x="65" y="25" text-anchor="middle">Form submitted</text>
+          </g>
+          <g class="node node-core" transform="translate(178,130)">
+            <rect width="104" height="40" rx="8"/>
+            <text x="52" y="25" text-anchor="middle">n8n router</text>
+          </g>
+          <g class="node" transform="translate(320,60)">
+            <rect width="130" height="40" rx="8"/>
+            <text x="65" y="25" text-anchor="middle">Sheet updated</text>
+          </g>
+          <g class="node" transform="translate(320,210)">
+            <rect width="130" height="40" rx="8"/>
+            <text x="65" y="25" text-anchor="middle">Discord welcome</text>
+          </g>
+        </svg>
+        <div class="status-chip chip-1"><span class="dot"></span>Automation running</div>
+        <div class="status-chip chip-2"><span class="dot"></span>Community active</div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <p class="section-eyebrow"><span class="pulse-dot"></span>about</p>
+    <div class="about-grid">
+      <div class="about-copy">
+        <h2>Freelance, on purpose.</h2>
+        <p>Six-plus years across SaaS, e-commerce, real estate, and agency clients, mostly on Upwork and Fiverr. I design n8n, Make.com, and Zapier workflows and AI agent pipelines that remove manual busywork, and I run the human side of growing communities on Discord and Skool: onboarding, engagement, moderation, retention.</p>
+        <p class="about-note">Currently combining freelance delivery with a Management degree at Comenius University, Bratislava, expected 2028.</p>
+      </div>
+      <div class="stat-stack">
+        <div class="stat"><span class="stat-num">6+</span><span class="stat-label">years of freelance client work</span></div>
+        <div class="stat"><span class="stat-num">20+</span><span class="stat-label">concurrent client projects managed</span></div>
+        <div class="stat"><span class="stat-num">30%+</span><span class="stat-label">efficiency gained through automation</span></div>
+        <div class="stat"><span class="stat-num">50%+</span><span class="stat-label">faster response times after CRM automation</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-alt" id="services">
+    <p class="section-eyebrow"><span class="pulse-dot"></span>services</p>
+    <h2 class="section-title">Where I plug in.</h2>
+    <div class="card-grid">
+      <div class="service-card">
+        <span class="glyph">&#9881;</span>
+        <h3>Workflow &amp; AI Automation</h3>
+        <p>n8n, Make.com, and Zapier builds: order routing, data sync, lead pipelines, and AI-agent-powered workflows.</p>
+      </div>
+      <div class="service-card">
+        <span class="glyph">&#9737;</span>
+        <h3>Community Management</h3>
+        <p>End-to-end setup and daily running of Discord servers and Skool communities: onboarding, engagement, moderation, retention.</p>
+      </div>
+      <div class="service-card">
+        <span class="glyph">&#8644;</span>
+        <h3>API &amp; CRM Integration</h3>
+        <p>REST API integrations across HubSpot, Salesforce, Zoho, and custom tools to keep data flowing without manual re-entry.</p>
+      </div>
+      <div class="service-card">
+        <span class="glyph">&#9633;</span>
+        <h3>Operations &amp; Reporting</h3>
+        <p>Dashboards and SOPs that give teams real-time visibility into projects, tickets, and service performance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTOMATION TOOLKIT -->
+  <section class="section" id="toolkit">
+    <p class="section-eyebrow"><span class="pulse-dot"></span>automation toolkit</p>
+    <h2 class="section-title">Reference builds.</h2>
+    <p class="section-sub">Stylized diagrams of how each platform gets used, not literal product screenshots.</p>
+    <div class="toolkit-grid">
+
+      <div class="tool-card">
+        <div class="tool-canvas" data-accent="n8n">
+          <div class="canvas-chrome"><span></span><span></span><span></span></div>
+          <svg viewBox="0 0 260 110"><path class="tool-wire" d="M60,55 C100,55 100,30 150,30"/><path class="tool-wire" d="M60,55 C100,55 100,80 150,80"/>
+            <rect class="tool-node tool-node-fill" x="20" y="40" width="60" height="30" rx="6"/>
+            <rect class="tool-node" x="150" y="15" width="70" height="30" rx="6"/>
+            <rect class="tool-node" x="150" y="65" width="70" height="30" rx="6"/>
+          </svg>
+        </div>
+        <h3>n8n</h3>
+        <p>Self-hosted flows connecting forms, sheets, and AI agents.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-canvas" data-accent="make">
+          <div class="canvas-chrome"><span></span><span></span><span></span></div>
+          <svg viewBox="0 0 260 110"><path class="tool-wire" d="M50,55 C90,55 90,55 130,55" /><path class="tool-wire" d="M130,55 C170,55 170,55 210,55"/>
+            <circle class="tool-node tool-node-fill" cx="50" cy="55" r="26"/>
+            <circle class="tool-node" cx="130" cy="55" r="22"/>
+            <circle class="tool-node" cx="210" cy="55" r="22"/>
+          </svg>
+        </div>
+        <h3>Make.com</h3>
+        <p>Visual scenarios for multi-step data routing and sync.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="tool-canvas" data-accent="zapier">
+          <div class="canvas-chrome"><span></span><span></span><span></span></div>
+          <svg viewBox="0 0 260 110"><path class="tool-wire" d="M60,40 C100,40 100,55 150,55"/><path class="tool-wire" d="M60,70 C100,70 100,55 150,55" style="opacity:0"/>
+            <rect class="tool-node tool-node-fill" x="20" y="25" width="60" height="30" rx="15"/>
+            <rect class="tool-node" x="150" y="40" width="70" height="30" rx="15"/>
+          </svg>
+        </div>
+        <h3>Zapier</h3>
+        <p>Fast zap builds linking CRMs, forms, and notifications.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="section section-alt" id="community">
+    <p class="section-eyebrow"><span class="pulse-dot"></span>community management</p>
+    <h2 class="section-title">Discord &amp; Skool.</h2>
+    <p class="section-sub">Illustrative reference layouts, stylized, not literal product screenshots.</p>
+
+    <div class="community-grid">
+      <div class="community-card">
+        <div class="mock discord-mock">
+          <div class="d-rail">
+            <span class="d-dot d-dot-active"></span><span class="d-dot"></span><span class="d-dot"></span>
+          </div>
+          <div class="d-channels">
+            <p class="d-heading">MY COMMUNITY</p>
+            <p># welcome</p><p># announcements</p><p class="d-active"># general</p><p># wins</p>
+          </div>
+          <div class="d-chat">
+            <div class="d-msg"><span class="avatar" style="background:#5865F2">A</span>New member auto-role assigned ✓</div>
+            <div class="d-msg"><span class="avatar" style="background:#57F287">M</span>Weekly wins thread is live 🎉</div>
+            <div class="d-msg"><span class="avatar" style="background:#FEE75C;color:#1e1f22">S</span>Welcome flow triggered for 3 new members ✓</div>
+          </div>
+        </div>
+        <h3>Discord</h3>
+        <p>Server structure, roles, onboarding automation, and moderation.</p>
+      </div>
+
+      <div class="community-card">
+        <div class="mock skool-mock">
+          <div class="s-top">
+            <span class="s-title">Community</span>
+            <span class="s-nav s-nav-active">Community</span><span class="s-nav">Classroom</span><span class="s-nav">Calendar</span>
+          </div>
+          <div class="s-body">
+            <div class="s-feed">
+              <span class="s-avatar"></span>
+              <p>New member intro 👋. Day-1 automation tagged them and sent the starter guide.</p>
+              <p class="s-meta">🔥 Likes &nbsp; 💬 Comments</p>
+            </div>
+            <div class="s-leader">
+              <p class="s-heading">LEADERBOARD</p>
+              <div class="s-bar" style="width:90%"></div>
+              <div class="s-bar s-bar-mute" style="width:60%"></div>
+              <div class="s-bar s-bar-mute" style="width:40%"></div>
+            </div>
+          </div>
+        </div>
+        <h3>Skool</h3>
+        <p>Feed engagement, leaderboards, and retention tracking.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <p class="section-eyebrow"><span class="pulse-dot"></span>skills</p>
+    <h2 class="section-title">The stack.</h2>
+    <div class="terminal">
+      <div class="terminal-bar"><span></span><span></span><span></span></div>
+      <div class="terminal-body">
+        <p><span class="prompt">$</span> automation</p>
+        <p class="tags">n8n · Make.com · Zapier · Airtable · GoHighLevel</p>
+        <p><span class="prompt">$</span> community</p>
+        <p class="tags">Discord · Skool</p>
+        <p><span class="prompt">$</span> crm --support</p>
+        <p class="tags">HubSpot · Salesforce · Zoho · Zendesk · Intercom · Freshdesk</p>
+        <p><span class="prompt">$</span> collaboration</p>
+        <p class="tags">Jira · Trello · Asana · Confluence · Microsoft Teams</p>
+        <p><span class="prompt">$</span> cloud --basic</p>
+        <p class="tags">AWS (EC2, S3, Lambda, RDS) · Azure · GCP</p>
+        <p><span class="prompt">$</span> ai-tools</p>
+        <p class="tags">ChatGPT · Claude · Microsoft Copilot · GitHub Copilot · prompt engineering</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <p class="section-eyebrow"><span class="pulse-dot"></span>experience</p>
+    <h2 class="section-title">Where it happened.</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-marker"><span>01</span></div>
+        <div class="tl-content">
+          <h3>Digital Project Manager &amp; Client Support Specialist</h3>
+          <p class="tl-meta">Upwork · Freelance / Contract &nbsp;|&nbsp; Jan 2020 – Present &nbsp;|&nbsp; Remote</p>
+          <ul>
+            <li>Supported 20+ concurrent client projects using Agile and hybrid delivery frameworks.</li>
+            <li>Automated recurring tasks via HubSpot, Salesforce, Zoho, lifting cross-team efficiency 30%+.</li>
+            <li>Built real-time reporting dashboards and worked with REST APIs across CRM &amp; marketing platforms.</li>
+            <li>Client onboarding using Slack, Discord, and Skool.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" id="testimonials">
+    <p class="section-eyebrow"><span class="pulse-dot"></span>testimonials</p>
+    <h2 class="section-title">What clients say.</h2>
+    <div class="quote-grid">
+      <div class="quote-card">
+        <p class="quote-mark">&#8220;</p>
+        <p class="quote-text">Delivered our order-routing automation faster than expected and it hasn't broken once since launch.</p>
+        <p class="quote-name">Randi</p>
+        <p class="quote-role">Ataria Media Agency</p>
+      </div>
+      <div class="quote-card">
+        <p class="quote-mark">&#8220;</p>
+        <p class="quote-text">Our Discord went from a ghost town to an active daily community within weeks of the new onboarding flow.</p>
+        <p class="quote-name">Sophia</p>
+        <p class="quote-role">Lili Sophia</p>
+      </div>
+      <div class="quote-card">
+        <p class="quote-mark">&#8220;</p>
+        <p class="quote-text">Clear communicator, understood our CRM mess immediately, and cleaned it up without disrupting the team.</p>
+        <p class="quote-name">Leon</p>
+        <p class="quote-role">Snapi Labs</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <p class="section-eyebrow eyebrow-dark"><span class="pulse-dot"></span>contact</p>
+    <h2 class="contact-title">Let's automate the busywork,<br>and grow the community.</h2>
+    <p class="contact-sub">Available for freelance projects and part-time contract work.</p>
+    <div class="contact-actions">
+      <a href="mailto:mcdaviesakwuebue@gmail.com" class="btn btn-primary">mcdaviesakwuebue@gmail.com</a>
+      <button class="btn btn-ghost-dark" id="copyEmail">Copy email</button>
+    </div>
+    <div class="contact-meta">
+      <a href="https://linkedin.com/in/mcdavies-akwuebue-76b02097" target="_blank" rel="noopener">LinkedIn</a>
+      <span>+421 944 437 870</span>
+      <span>Bratislava, Slovakia (remote-friendly)</span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> McDavies Akwuebue. Built with a workflow, naturally.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
